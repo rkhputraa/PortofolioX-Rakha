@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Welcome to my Portofolio</title>
+    <meta name="claude:search" content="A one-page photography and videography portfolio with black text on white: floating navigation, typing intro, about, journey timeline, gallery and contact form. Sections animate while scrolling up and down.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav><b>PORTOFOLIO.</b><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Journey</a><a href="#projects">Gallery</a><a href="#contacts">Contacts</a><button id="mode" aria-label="Toggle light or dark mode">☀</button></nav>
+    <main>
+        <section id="home" class="two">
+            <div class="reveal">
+                <h1>Hi, I’m Rakha Putra</h1>
+                <p class="role" id="role"></p>
+                <p class="mute">Hello! I enjoy photography and videography, especially public and automotive shoots. I am also currently learning to code, with a focus on web development.</p>
+                <a class="btn solid" href="#projects">View My Work</a><a class="btn" href="#contacts">Contact Me</a>
+                <div class="connect">
+                    <p>Connect</p><a href="#contacts" aria-label="Instagram">IG</a><a href="#contacts" aria-label="YouTube">YT</a><a href="#contacts" aria-label="TikTok">TT</a></div>
+            </div>
+            <div class="reveal">
+                <div class="photo"><img src="img/profile.jpeg" alt="Rakha Putra"></div>
+                <div class="info">
+                    <div class="card"><span class="ico">◷</span>Photography &amp; videography</div>
+                    <div class="card"><span class="ico">◎</span>Public shoot</div>
+                    <div class="card"><span class="ico">▣</span>Automotive</div>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <div class="reveal">
+                <p class="eyebrow">DISCOVER</p>
+                <h2>About Me</h2>
+            </div>
+            <div class="about">
+                <div class="photo tall reveal"><img src="img/profile.jpeg" alt="Rakha Putra"></div>
+                <div class="reveal">
+                    <div class="grid">
+                        <div class="col">
+                            <h3>Who Am I</h3>
+                            <p class="mute">I enjoy capturing moments on the street, at events, and around vehicles. I am also learning to code, particularly web development.</p>
+                        </div>
+                        <div class="col">
+                            <h3>My Approach</h3>
+                            <p class="mute">I aim to capture moments naturally, with careful attention to light, angle, and detail.</p>
+                        </div>
+                    </div>
+                    <h3 class="details">Personal Details</h3>
+                    <dl>
+                        <div><dt>NAME</dt>
+                            <dd>Rakha Putra</dd>
+                        </div>
+                        <div><dt>PLACE OF BIRTH</dt>
+                            <dd>Depok</dd>
+                        </div>
+                        <div><dt>EDUCATION</dt>
+                            <dd>Universitas Indraprasta</dd>
+                        </div>
+                        <div><dt>STATUS</dt>
+                            <dd>Open to collaboration</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+        <section id="experience">
+            <h2 class="reveal">My Journey</h2>
+            <div class="timeline" id="timeline"><i id="fill"></i>
+                <article>
+                    <div class="card reveal"><small>PRESENT</small>
+                        <h3>Learning to Code</h3>
+                        <h4>WEB DEVELOPMENT</h4>
+                        <p class="mute">Currently learning to build websites, from layouts to animations.</p>
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JAVASCRIPT</li>
+                        </ul>
+                    </div>
+                </article>
+                <article>
+                    <div class="card reveal"><small>YEAR</small>
+                        <h3>Public Shoot</h3>
+                        <h4>HOBBY</h4>
+                        <p class="mute">Photographing street scenes, daily activities, and events.</p>
+                        <ul>
+                            <li>STREET</li>
+                            <li>EVENT</li>
+                            <li>WEDDING</li>
+                        </ul>
+                    </div>
+                </article>
+                <article>
+                    <div class="card reveal"><small>YEAR</small>
+                        <h3>Automotive Shoot</h3>
+                        <h4>HOBBY</h4>
+                        <p class="mute">Photos and videos of cars and motorcycles, from close-up details to rolling shots.</p>
+                        <ul>
+                            <li>CAR</li>
+                            <li>MOTORCYCLE</li>
+                            <li>VIDEO</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="projects">
+            <h2 class="reveal">Gallery</h2>
+            <div class="grid">
+                <div class="card project reveal"><img src="img/Street.jpeg" alt="Street Moment">
+                    <h3>Street Moment</h3>
+                    <p class="mute">Public shoot</p>
+                </div>
+                <div class="card project reveal"><img src="img/cars.jpeg" alt="Car Detail">
+                    <h3>Car Detail</h3>
+                    <p class="mute">Automotive</p>
+                </div>
+                <div class="card project reveal"><img src="img/Night.jpeg" alt="City Night">
+                    <h3>City Night</h3>
+                    <p class="mute">Public shoot</p>
+                </div>
+                <div class="card project reveal"><img src="img/Bikes.jpeg" alt="Motorcycle Portrait">
+                    <h3>Motorcycle Portrait</h3>
+                    <p class="mute">Automotive</p>
+                </div>
+                <div class="card project reveal"><img src="img/train.jpeg" alt="Public Transportation">
+                    <h3>Public Transportation</h3>
+                    <p class="mute">Public shoot</p>
+                </div>
+                <div class="card project reveal"><img src="img/Wedding.JPG" alt="Wedding Ceremony">
+                    <h3>Wedding Ceremony</h3>
+                    <p class="mute">Wedding</p>
+                </div>
+            </div>
+        </section>
+        <section id="contacts">
+            <h2 class="reveal">Contacts</h2>
+            <form id="form" class="card reveal">
+                <h3>Send an Email directly.</h3>
+                <label>NAME<input name="nama" placeholder="Rakha Putra" required></label>
+                <label>EMAIL<input name="email" type="email" placeholder="rakha.putra@example.com" required></label>
+                <label>MESSAGE<textarea name="pesan" rows="6" placeholder="Your message here..." required></textarea></label>
+                <button class="send">SEND MESSAGE</button>
+                <p class="mute" id="status" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <div class="chat"><a href="#contacts" aria-label="Contact">💬</a></div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
